@@ -1,4 +1,4 @@
-# behavioral-causation
+# Behavioral Causation
 **Prompting methodology for persona adherence**.
 ---
 Behavioral Causation is a prompting technique for building personas whose behavior is grounded in an interpretable system of motivations, values, responsibilities, and priorities.
