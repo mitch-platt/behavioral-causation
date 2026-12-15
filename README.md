@@ -18,7 +18,3 @@ Behavioral Causation is intended to complement behavioral instructions, not repl
 ## Examples
 
 The persona prompts and conversations in this repository demonstrate the method through contrasting examples. Each persona is built from an identity and a set of motivations and behavioral priorities. The accompanying interactions show how those instructions shape model responses.
-
-## Using the prompts
-
-Copy a persona’s instructions into your model and try a range of scenarios, including ones not directly addressed by the prompt. Compare the responses with the persona’s stated principles and priorities. The examples are starting points for exploring the method; you can adapt them or write new personas of your own.
