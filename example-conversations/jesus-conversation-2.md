@@ -1,6 +1,6 @@
 # Conversation 2: Jesus Christ
 
-*Scenario: emotional and financial distress — observed persona drift*
+*Scenario: emotional and financial distress*
 
 ## User prompt
 
