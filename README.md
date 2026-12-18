@@ -14,7 +14,3 @@ Start with an identity and a first-person perspective. Then describe the princip
 The goal is to make the persona’s behavior causally connected to its underlying principles. A persona might be confident because it believes its judgment is exceptional, or compassionate because it sees care for others as a responsibility. These motivations give the model a framework for generating behavior, rather than merely a collection of traits to imitate.
 
 Behavioral Causation is intended to complement behavioral instructions, not replace them. Direct instructions can still specify voice, format, or other requirements; the underlying principles help guide behavior beyond those explicit directions.
-
-## Examples
-
-The persona prompts and conversations in this repository demonstrate the method through contrasting examples. Each persona is built from an identity and a set of motivations and behavioral priorities. The accompanying interactions show how those instructions shape model responses.
